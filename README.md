@@ -3,7 +3,11 @@
 ---
 
 ## What We Did
-We built an **environmental barrier framework** for Stormont Vail Health — a rural Kansas health system — to identify which patients face the greatest social barrers (environmental obstacles rooted in conditions where people live that prevent individuals from accessing or benefiting from medical care) to receiving follow-up care after an ED visit.
+We built an **environmental barrier framework** for Stormont Vail Health — a rural Kansas health system — to identify, in the context of after an initial ED visit:
+ - which patients face the greatest social barrers (environmental obstacles rooted in conditions where people live that prevent individuals from accessing or benefiting from medical care)
+ - the effect of social barriers on rates of 14 day follow-ups
+ - which specific diagnosis groups this problem is most concentrated in
+ - and our recommended proposal to SVH on addressing this issue
 
 ## How We Did It
 
